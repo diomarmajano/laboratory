@@ -11,17 +11,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.stream.Collectors;
-// import org.springframework.hateoas.server.mvc.WebMvcLinkBuilder;
-// import org.springframework.hateoas.CollectionModel;
-
-
-// import java.util.List;
-// import java.util.Optional;
-// import java.util.stream.Collectors;
-
-// import org.slf4j.LoggerFactory;
-
-// import org.slf4j.Logger;
 
 @RestController
 @RequestMapping("/users")
